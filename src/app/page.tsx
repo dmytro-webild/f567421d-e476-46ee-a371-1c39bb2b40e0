@@ -29,7 +29,7 @@ export default function LandingPage() {
     >
       <div id="nav" data-section="nav">
         <NavbarStyleApple
-          brandName="Luxury Landscapes"
+          brandName="texas landscapping "
           navItems={[
             { name: "Portfolio", id: "portfolio" },
             { name: "About", id: "about" },
