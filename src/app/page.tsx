@@ -44,7 +44,7 @@ export default function LandingPage() {
         <HeroBillboardTestimonial
           title="Luxury Landscapes Designed, Built, and Perfected"
           description="Transform your outdoor space into a premium retreat. Explore 15 years of award-winning landscaping projects and discover why 500 satisfied clients trust us with their most valuable properties."
-          background={{ variant: "circleGradient" }}
+          background={{ variant: "radial-gradient" }}
           tag="Premium Portfolio"
           tagIcon={Award}
           tagAnimation="slide-up"
@@ -66,19 +66,19 @@ export default function LandingPage() {
           testimonials={[
             {
               name: "Victoria Sterling",              handle: "@victorialifestyle",              testimonial: "Transformed our estate into an outdoor masterpiece. The attention to detail and craftsmanship exceeded all expectations.",              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/fashionable-young-woman-posing-with-suitcase-standing-hotel-hallway_23-2148033329.jpg?_wi=1",              imageAlt: "Victoria Sterling, luxury homeowner"
+              imageSrc: "http://img.b2bpic.net/free-photo/fashionable-young-woman-posing-with-suitcase-standing-hotel-hallway_23-2148033329.jpg",              imageAlt: "Victoria Sterling, luxury homeowner"
             },
             {
               name: "Michael Chen",              handle: "@chenproperties",              testimonial: "Manages our corporate campus landscaping with professionalism and innovation. Highly recommended for premium projects.",              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/portrait-successful-businesswoman-with-charming-smile-posing-street-with-interesting-architecture-background_613910-3354.jpg?_wi=1",              imageAlt: "Michael Chen, commercial property manager"
+              imageSrc: "http://img.b2bpic.net/free-photo/portrait-successful-businesswoman-with-charming-smile-posing-street-with-interesting-architecture-background_613910-3354.jpg",              imageAlt: "Michael Chen, commercial property manager"
             },
             {
               name: "Alexandra Rossi",              handle: "@rossidesign",              testimonial: "Their design expertise brought our vision to life. Every plant, stone, and detail was perfectly executed.",              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/hotel-receptionist-work_23-2149661589.jpg?_wi=1",              imageAlt: "Alexandra Rossi, luxury homebuyer"
+              imageSrc: "http://img.b2bpic.net/free-photo/hotel-receptionist-work_23-2149661589.jpg",              imageAlt: "Alexandra Rossi, luxury homebuyer"
             },
             {
               name: "James Whitmore",              handle: "@whitmorecorp",              testimonial: "15 years of consistent excellence. They understand premium landscaping like no one else.",              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/young-serious-man-jacket-holding-laptop-computer-while-standing_171337-19838.jpg?_wi=1",              imageAlt: "James Whitmore, facility manager"
+              imageSrc: "http://img.b2bpic.net/free-photo/young-serious-man-jacket-holding-laptop-computer-while-standing_171337-19838.jpg",              imageAlt: "James Whitmore, facility manager"
             }
           ]}
           useInvertedBackground={false}
@@ -112,11 +112,11 @@ export default function LandingPage() {
           features={[
             {
               id: 1,
-              tag: "Design",              title: "Landscape Design & Consultation",              subtitle: "Expert design services",              description: "Custom landscape architecture blending aesthetics, functionality, and sustainability for residential estates and commercial properties.",              imageSrc: "http://img.b2bpic.net/free-photo/sofa-chair_74190-437.jpg?_wi=1",              imageAlt: "Professional landscape design consultation"
+              tag: "Design",              title: "Landscape Design & Consultation",              subtitle: "Expert design services",              description: "Custom landscape architecture blending aesthetics, functionality, and sustainability for residential estates and commercial properties.",              imageSrc: "http://img.b2bpic.net/free-photo/sofa-chair_74190-437.jpg",              imageAlt: "Professional landscape design consultation"
             },
             {
               id: 2,
-              tag: "Installation",              title: "Installation & Construction",              subtitle: "Premium execution",              description: "Expert installation of hardscaping, irrigation systems, lighting, water features, and plantings with meticulous attention to detail.",              imageSrc: "http://img.b2bpic.net/free-photo/path-leads-white-building-green-hill_1304-3762.jpg?_wi=1",              imageAlt: "Professional landscape installation and construction"
+              tag: "Installation",              title: "Installation & Construction",              subtitle: "Premium execution",              description: "Expert installation of hardscaping, irrigation systems, lighting, water features, and plantings with meticulous attention to detail.",              imageSrc: "http://img.b2bpic.net/free-photo/path-leads-white-building-green-hill_1304-3762.jpg",              imageAlt: "Professional landscape installation and construction"
             },
             {
               id: 3,
@@ -142,10 +142,10 @@ export default function LandingPage() {
           carouselMode="buttons"
           products={[
             {
-              id: "project-1",              name: "Montecito Estate Redesign",              price: "Award Winner 2023",              imageSrc: "http://img.b2bpic.net/free-photo/sofa-chair_74190-437.jpg?_wi=2",              imageAlt: "Luxury Montecito estate landscape transformation"
+              id: "project-1",              name: "Montecito Estate Redesign",              price: "Award Winner 2023",              imageSrc: "http://img.b2bpic.net/free-photo/sofa-chair_74190-437.jpg",              imageAlt: "Luxury Montecito estate landscape transformation"
             },
             {
-              id: "project-2",              name: "Corporate Campus Revitalization",              price: "Commercial Excellence",              imageSrc: "http://img.b2bpic.net/free-photo/path-leads-white-building-green-hill_1304-3762.jpg?_wi=2",              imageAlt: "Premium corporate headquarters landscaping project"
+              id: "project-2",              name: "Corporate Campus Revitalization",              price: "Commercial Excellence",              imageSrc: "http://img.b2bpic.net/free-photo/path-leads-white-building-green-hill_1304-3762.jpg",              imageAlt: "Premium corporate headquarters landscaping project"
             },
             {
               id: "project-3",              name: "Coastal Villa Enhancement",              price: "Residential Masterpiece",              imageSrc: "http://img.b2bpic.net/free-photo/building-night_1127-3370.jpg",              imageAlt: "Luxury coastal villa landscape design and installation"
@@ -175,19 +175,19 @@ export default function LandingPage() {
           testimonials={[
             {
               id: "1",              name: "Victoria Sterling",              role: "Luxury Homeowner",              company: "Montecito Estates",              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/fashionable-young-woman-posing-with-suitcase-standing-hotel-hallway_23-2148033329.jpg?_wi=2",              imageAlt: "Victoria Sterling testimonial photo"
+              imageSrc: "http://img.b2bpic.net/free-photo/fashionable-young-woman-posing-with-suitcase-standing-hotel-hallway_23-2148033329.jpg",              imageAlt: "Victoria Sterling testimonial photo"
             },
             {
               id: "2",              name: "Michael Chen",              role: "Commercial Property Manager",              company: "TechCorp Headquarters",              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/portrait-successful-businesswoman-with-charming-smile-posing-street-with-interesting-architecture-background_613910-3354.jpg?_wi=2",              imageAlt: "Michael Chen testimonial photo"
+              imageSrc: "http://img.b2bpic.net/free-photo/portrait-successful-businesswoman-with-charming-smile-posing-street-with-interesting-architecture-background_613910-3354.jpg",              imageAlt: "Michael Chen testimonial photo"
             },
             {
               id: "3",              name: "Alexandra Rossi",              role: "Luxury Homebuyer",              company: "Coastal Properties Inc",              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/hotel-receptionist-work_23-2149661589.jpg?_wi=2",              imageAlt: "Alexandra Rossi testimonial photo"
+              imageSrc: "http://img.b2bpic.net/free-photo/hotel-receptionist-work_23-2149661589.jpg",              imageAlt: "Alexandra Rossi testimonial photo"
             },
             {
               id: "4",              name: "James Whitmore",              role: "Facility Manager",              company: "Premier Resort Group",              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/young-serious-man-jacket-holding-laptop-computer-while-standing_171337-19838.jpg?_wi=2",              imageAlt: "James Whitmore testimonial photo"
+              imageSrc: "http://img.b2bpic.net/free-photo/young-serious-man-jacket-holding-laptop-computer-while-standing_171337-19838.jpg",              imageAlt: "James Whitmore testimonial photo"
             },
             {
               id: "5",              name: "Catherine Lambert",              role: "Design-Conscious Buyer",              company: "Beverly Hills Properties",              rating: 5,
